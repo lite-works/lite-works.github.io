@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lite Works builds lightweight desktop AI agents for everyday files. Meet Lite Cowork for Windows and use your own API key with a supported model.">
+  <title>Lite Works · Desktop AI for everyday work</title>
+  <link rel="icon" href="assets/swift.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<header class="wrap">
+  <a class="brand" href="#top" aria-label="Lite Works"><img src="assets/swift.webp" alt="" width="52" height="52">lite works<span>.</span></a>
+  <nav>
+    <button id="language" hidden lang="zh-CN" type="button">中文</button>
+    <a href="https://github.com/lite-works" aria-label="Lite Works on GitHub">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  </nav>
+</header>
+<main>
+  <div class="hero wrap">
+    <div>
+      <h1><span data-zh="桌面 AI">Desktop AI</span><br><em data-zh="轻松上手。">made light.</em></h1>
+      <p data-zh="Lite Works 打造轻量的桌面智能体。用日常语言修改文档、读懂表格，不用学命令行。">We build lightweight desktop agents that help you edit documents and understand spreadsheets in plain language. No terminal required.</p>
+      <a href="#cowork" class="cta"><span data-zh="认识 Lite Cowork">Meet Lite Cowork</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
+    </div>
+    <div class="flight" aria-hidden="true">
+      <svg viewBox="0 0 540 405" fill="none">
+        <path stroke="#7bcbdc" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 9" d="M4 315C68 346 133 326 128 292C123 259 70 286 97 319C122 350 164 343 180 314"/>
+        <g stroke="#83d3dc" stroke-width="3" stroke-linecap="round"><path d="M91 116h48m-27 15h45M422 310h57m-68 14h27M419 62h31"/></g>
+      </svg>
+      <img src="assets/swift.webp" width="500" height="500" alt="">
+    </div>
+  </div>
+  <section id="cowork" aria-labelledby="product">
+    <div class="wrap grid">
+      <div class="intro">
+        <div class="app"><img src="assets/pair.webp" alt="" width="60" height="60"><div><h2 id="product">Lite Cowork</h2><small data-zh="Windows 桌面应用">For Windows</small></div></div>
+        <h3 data-zh="从手边的文件开始">Start with a file.</h3>
+        <p data-zh="打开本地文件就能编辑。想用 AI 时，用自己的 API Key 连接 OpenAI、Anthropic 或 OpenRouter，选择支持的模型。选中文字或单元格，先看建议，再决定是否采纳。">Open and edit local files without setting up AI. For AI help, bring your own API key from OpenAI, Anthropic or OpenRouter and pick a supported model. Select text or a cell, then review the suggestion before you decide what to keep.</p>
+        <small data-zh="AI 服务的费用和用量上限由服务商决定。">Your provider’s fees and usage limits apply to AI requests.</small>
+      </div>
+      <div class="demo">
+        <div class="switch" hidden>
+          <button type="button" data-zh="精简文字" aria-pressed="true">Rewrite text</button>
+          <button type="button" data-zh="解释公式" aria-pressed="false">Explain a formula</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <article>
+            <div class="label" data-zh="示例 · 会议纪要">Example · Meeting notes</div>
+            <p><mark data-zh="会上大家一致认为，应该由小林在周五之前把修改后的预算发给团队。">It was agreed during the meeting that Maya would be responsible for sending the revised budget by Friday.</mark></p>
+            <div class="label reply" data-zh="修改建议">Suggested edit</div>
+            <p data-zh="小林周五前把新版预算发给团队。">Maya will send the revised budget by Friday.</p>
+          </article>
+          <article hidden>
+            <div class="label" data-zh="示例 · 季度销售额">Example · Quarterly sales</div>
+            <p><code>=IFERROR((C2-B2)/B2,0)</code></p>
+            <div class="label reply" data-zh="公式解释">Explanation</div>
+            <p data-zh="计算本季度（C2）比上季度（B2）增长了百分之几。如果上季度销售额为零，或计算出错，结果会显示为零。">This gives the growth rate from last quarter (B2) to this quarter (C2). If B2 is zero or the calculation fails, it returns zero.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><strong>Lite Works<span>.</span></strong><span lang="en">Sponsored by BA Research, based in Calgary, AB.</span></footer>
+</body>
+</html>
